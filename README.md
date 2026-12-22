@@ -8,6 +8,9 @@
 
 [English](#english) · [Español](#español)
 
+![Galimany Search for Agents — Admin Dashboard](docs/search-for-agents-panel.png)
+*Settings dashboard ("Search for Agents") — local lexical index, `/.well-known/search` & REST endpoints, AI query analytics, and live Markdown output for any WordPress domain.*
+
 ---
 
 ## English
